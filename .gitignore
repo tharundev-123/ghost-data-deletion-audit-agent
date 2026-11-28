@@ -1,0 +1,41 @@
+# Environment and secrets
+.env
+*.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Local data & LLM/OCR caches
+cache/
+.cache/
+
+# Logs (exclude all logs except log.txt required by challenge AGENTS.md)
+*.log
+!log.txt
+
+# OS and Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local credentials
+*credential*
+*secret*
+*.pem
+*.key
